@@ -11,7 +11,7 @@ Small JavaScript and Python helpers for the arithmetic behind a perfume formula,
 
 **中文：** 香水調配計算（稀釋、濃度換算、天平最小秤量、按 CAS 號合計）與 IFRA 第 51 次修訂的產品類別。香水稀释与浓度计算，附 IFRA 第 51 次修订产品类别。
 
-There is a browser version at [transcent.ai/tools/dilution-calculator](https://transcent.ai/tools/dilution-calculator).
+Browser versions are available at [transcent.ai/tools/dilution-calculator](https://transcent.ai/tools/dilution-calculator) (dilution), [transcent.ai/tools/perfume-concentration-calculator](https://transcent.ai/tools/perfume-concentration-calculator) (concentrate to finished product), and [transcent.ai/tools/ifra-checker](https://transcent.ai/tools/ifra-checker) (IFRA 51st category check).
 
 ## JavaScript
 
