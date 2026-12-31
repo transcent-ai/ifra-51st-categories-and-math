@@ -1,0 +1,186 @@
+[
+  {
+    "code": "1",
+    "name": "Products applied to the lips",
+    "phototoxicity_basis": "leave_on",
+    "examples": [
+      "lipstick",
+      "lip balm"
+    ]
+  },
+  {
+    "code": "2",
+    "name": "Products applied to the axillae (underarms)",
+    "phototoxicity_basis": "leave_on",
+    "examples": [
+      "deodorant",
+      "antiperspirant",
+      "body spray"
+    ]
+  },
+  {
+    "code": "3",
+    "name": "Products applied to the face using fingertips",
+    "phototoxicity_basis": "leave_on",
+    "examples": [
+      "eye make-up",
+      "facial make-up",
+      "facial masks"
+    ]
+  },
+  {
+    "code": "4",
+    "name": "Fine fragrance products",
+    "phototoxicity_basis": "leave_on",
+    "examples": [
+      "eau de parfum",
+      "eau de toilette",
+      "cologne",
+      "solid perfume",
+      "aftershave (except creams and balms)"
+    ]
+  },
+  {
+    "code": "5A",
+    "name": "Body products applied using the hands (palms), primarily leave-on",
+    "phototoxicity_basis": "leave_on",
+    "examples": [
+      "body lotion",
+      "body oil",
+      "foot cream"
+    ]
+  },
+  {
+    "code": "5B",
+    "name": "Face products applied using the hands (palms), primarily leave-on",
+    "phototoxicity_basis": "leave_on",
+    "examples": [
+      "facial moisturizer",
+      "facial toner",
+      "beard care"
+    ]
+  },
+  {
+    "code": "5C",
+    "name": "Hand products applied using the hands (palms), primarily leave-on",
+    "phototoxicity_basis": "leave_on",
+    "examples": [
+      "hand cream",
+      "nail care",
+      "hand sanitizer"
+    ]
+  },
+  {
+    "code": "5D",
+    "name": "Baby products applied using the hands (palms), primarily leave-on",
+    "phototoxicity_basis": "leave_on",
+    "examples": [
+      "baby lotion",
+      "baby oil",
+      "baby powder"
+    ]
+  },
+  {
+    "code": "6",
+    "name": "Products with oral and lip exposure",
+    "phototoxicity_basis": "rinse_off",
+    "examples": [
+      "toothpaste",
+      "mouthwash",
+      "breath spray"
+    ]
+  },
+  {
+    "code": "7A",
+    "name": "Rinse-off products applied to the hair with some hand contact",
+    "phototoxicity_basis": "rinse_off",
+    "examples": [
+      "rinse-off hair dye",
+      "rinse-off permanent or relaxer"
+    ]
+  },
+  {
+    "code": "7B",
+    "name": "Leave-on products applied to the hair with some hand contact",
+    "phototoxicity_basis": "leave_on",
+    "examples": [
+      "hair spray",
+      "leave-on conditioner",
+      "dry shampoo",
+      "hair perfume"
+    ]
+  },
+  {
+    "code": "8",
+    "name": "Products with significant anogenital exposure",
+    "phototoxicity_basis": "leave_on",
+    "examples": [
+      "intimate wipes",
+      "tampons",
+      "baby wipes",
+      "wet toilet paper"
+    ]
+  },
+  {
+    "code": "9",
+    "name": "Products with body and hand exposure, primarily rinse-off",
+    "phototoxicity_basis": "rinse_off",
+    "examples": [
+      "bar soap",
+      "shampoo",
+      "shower gel",
+      "bath bombs"
+    ]
+  },
+  {
+    "code": "10A",
+    "name": "Household care products with mostly hand contact",
+    "phototoxicity_basis": "rinse_off",
+    "examples": [
+      "hand dishwashing liquid",
+      "laundry detergent with skin contact",
+      "surface cleaner",
+      "reed diffuser"
+    ]
+  },
+  {
+    "code": "10B",
+    "name": "Household care products with mostly hand contact, including aerosol and spray products with potential leave-on skin contact",
+    "phototoxicity_basis": "leave_on",
+    "examples": [
+      "air freshener spray",
+      "aerosol insecticide",
+      "animal spray"
+    ]
+  },
+  {
+    "code": "11A",
+    "name": "Products with intended skin contact but minimal transfer of fragrance to skin from an inert substrate, without UV exposure",
+    "phototoxicity_basis": "not_applicable",
+    "examples": [
+      "baby diapers",
+      "feminine hygiene pads",
+      "dry toilet paper"
+    ]
+  },
+  {
+    "code": "11B",
+    "name": "Products with intended skin contact but minimal transfer of fragrance to skin from an inert substrate, with potential UV exposure",
+    "phototoxicity_basis": "leave_on",
+    "examples": [
+      "scented socks and gloves",
+      "facial tissues",
+      "paper towels",
+      "pillow spray"
+    ]
+  },
+  {
+    "code": "12",
+    "name": "Products not intended for direct skin contact, with minimal or insignificant transfer to skin",
+    "phototoxicity_basis": "not_applicable",
+    "examples": [
+      "candles",
+      "incense"
+    ]
+  }
+]

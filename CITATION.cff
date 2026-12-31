@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Fragrance dilution maths and IFRA 51st Amendment categories"
+type: software
+authors:
+  - name: "Transcent"
+    website: "https://transcent.ai"
+version: 0.1.0
+date-released: 2026-12-31
+license: Apache-2.0
+repository-code: "https://github.com/transcent-ai/ifra-51st-categories-and-math"
+keywords:
+  - "IFRA"
+  - "perfumery"
+  - "dilution"

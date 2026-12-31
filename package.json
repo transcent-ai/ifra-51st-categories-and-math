@@ -1,0 +1,23 @@
+{
+  "name": "@transcent-ai/fragrance-math",
+  "version": "0.1.0",
+  "description": "Zero-dependency perfumery dilution, serial dilution, balance minimum-weight, IFRA 51st category definitions, and cross-source CAS aggregation math.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./data/ifra-51st-categories.json": "./data/ifra-51st-categories.json"
+  },
+  "files": ["data", "src", "python", "README.md", "LICENSE", "NOTICE"],
+  "scripts": {
+    "test": "node --test test/math.test.mjs"
+  },
+  "keywords": ["perfumery", "ifra", "dilution", "fragrance", "formulation", "balance", "cas"],
+  "homepage": "https://transcent.ai/tools/dilution-calculator",
+  "repository": "github:transcent-ai/ifra-51st-categories-and-math",
+  "license": "Apache-2.0"
+}
